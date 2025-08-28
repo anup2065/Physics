@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Formulas Reference</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+            color: #334155; /* Darker text */
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        h1, h2, h3 {
+            color: #1e293b; /* Even darker blue-gray for headings */
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            border-bottom: 3px solid #64748b;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-top: 2rem;
+            border-bottom: 2px solid #94a3b8;
+            padding-bottom: 0.5rem;
+        }
+        h3 {
+            font-size: 1.5rem;
+            margin-top: 1.5rem;
+            color: #475569;
+        }
+        p, ul {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        strong {
+            color: #0f172a;
+        }
+        .formula-block {
+            background-color: #ffffff;
+            border-radius: 0.75rem; /* rounded-xl */
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* shadow-md */
+            border: 1px solid #e2e8f0;
+        }
+        .formula-item {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            margin-bottom: 0.75rem;
+        }
+        .formula-item strong {
+            flex-basis: 100%;
+            margin-bottom: 0.25rem;
+            font-size: 1.1rem;
+            color: #334155;
+        }
+        .formula-item span {
+            font-family: 'Georgia', serif; /* A more classic font for formulas */
+            font-size: 1.05rem;
+            flex-grow: 1;
+            overflow-x: auto; /* Allow horizontal scrolling for long formulas */
+            padding: 0.25rem 0;
+        }
+
+        /* Responsive adjustments */
+        @media (min-width: 640px) {
+            .formula-item strong {
+                flex-basis: auto;
+                margin-right: 1rem;
+                margin-bottom: 0;
+                min-width: 150px; /* Give more space for formula names on larger screens */
+            }
+            .formula-item span {
+                flex-grow: 1;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-center my-8 text-slate-800">Essential Physics Formulas</h1>
+        </header>
+
+        <main>
+            <section class="formula-block">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-700">1. Mechanics</h2>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Vectors</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Vector Addition:</strong>
+                        <span>$C = A + B$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Scalar Product (Dot Product):</strong>
+                        <span>$A \cdot B = |A||B|\cos\theta$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Vector Product (Cross Product):</strong>
+                        <span>$|A \times B| = |A||B|\sin\theta$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Kinematics</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Uniform motion:</strong>
+                        <span>$v = u + at$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Displacement:</strong>
+                        <span>$s = ut + \frac{1}{2}at^2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Velocity squared:</strong>
+                        <span>$v^2 = u^2 + 2as$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Relative Velocity:</strong>
+                        <span>$v_{AB} = v_A - v_B$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Dynamics</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Newton's Second Law:</strong>
+                        <span>$F = ma$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Momentum:</strong>
+                        <span>$p = mv$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Impulse:</strong>
+                        <span>$J = F\Delta t = \Delta p$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Friction:</strong>
+                        <span>$f_s \le \mu_s N$ (static), $f_k = \mu_k N$ (kinetic)</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Rotational Mechanics</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Angular Velocity:</strong>
+                        <span>$\omega = \frac{d\theta}{dt}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Angular Acceleration:</strong>
+                        <span>$\alpha = \frac{d\omega}{dt}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Equations of rotational motion:</strong>
+                        <span>$\omega = \omega_0 + \alpha t$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Angular displacement:</strong>
+                        <span>$\theta = \omega_0 t + \frac{1}{2}\alpha t^2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Angular velocity squared:</strong>
+                        <span>$\omega^2 = \omega_0^2 + 2\alpha\theta$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Torque:</strong>
+                        <span>$\tau = I\alpha$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Moment of Inertia:</strong>
+                        <span>$I = \sum m_i r_i^2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Rotational Kinetic Energy:</strong>
+                        <span>$KE_{rot} = \frac{1}{2}I\omega^2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Angular Momentum:</strong>
+                        <span>$L = I\omega$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Work, Energy, and Power</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Work done:</strong>
+                        <span>$W = Fd\cos\theta$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Kinetic Energy:</strong>
+                        <span>$KE = \frac{1}{2}mv^2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Potential Energy:</strong>
+                        <span>$PE = mgh$ (gravitational), $PE = \frac{1}{2}kx^2$ (spring)</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Power:</strong>
+                        <span>$P = \frac{W}{t} = Fv$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Circular Motion</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Centripetal Acceleration:</strong>
+                        <span>$a_c = \frac{v^2}{r} = \omega^2 r$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Centripetal Force:</strong>
+                        <span>$F_c = \frac{mv^2}{r} = m\omega^2 r$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Gravitation</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Newton's Law of Gravitation:</strong>
+                        <span>$F = \frac{Gm_1 m_2}{r^2}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Gravitational Potential Energy:</strong>
+                        <span>$U = -\frac{Gm_1 m_2}{r}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Escape Velocity:</strong>
+                        <span>$v_{esc} = \sqrt{\frac{2GM}{R}}$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">SHM (Simple Harmonic Motion)</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Displacement:</strong>
+                        <span>$x = A\sin(\omega t + \phi)$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Velocity:</strong>
+                        <span>$v = A\omega\cos(\omega t + \phi)$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Acceleration:</strong>
+                        <span>$a = -A\omega^2\sin(\omega t + \phi) = -\omega^2 x$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Period:</strong>
+                        <span>$T = 2\pi\sqrt{\frac{m}{k}}$ (spring-mass), $T = 2\pi\sqrt{\frac{l}{g}}$ (simple pendulum)</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Elasticity</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Stress:</strong>
+                        <span>$\text{Stress} = \frac{\text{Force}}{\text{Area}}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Strain:</strong>
+                        <span>$\text{Strain} = \frac{\Delta L}{L}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Young's Modulus:</strong>
+                        <span>$Y = \frac{\text{Stress}}{\text{Strain}}$</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="formula-block">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-700">2. Heat and Thermodynamics</h2>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Quantity of Heat</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Specific Heat:</strong>
+                        <span>$Q = mc\Delta T$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Latent Heat:</strong>
+                        <span>$Q = mL$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Thermal Expansion</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Linear:</strong>
+                        <span>$\Delta L = \alpha L_0 \Delta T$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Area:</strong>
+                        <span>$\Delta A = \beta A_0 \Delta T$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Volume:</strong>
+                        <span>$\Delta V = \gamma V_0 \Delta T$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Coefficients relation:</strong>
+                        <span>$\beta = 2\alpha, \gamma = 3\alpha$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Laws of Thermodynamics</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>First Law:</strong>
+                        <span>$\Delta U = Q - W$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Second Law:</strong>
+                        <span>It's impossible for heat to spontaneously flow from a colder body to a hotter body. The entropy of an isolated system always increases.</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Ideal Gas</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Ideal Gas Law:</strong>
+                        <span>$PV = nRT$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Kinetic Energy of Gas Molecules:</strong>
+                        <span>$KE_{avg} = \frac{3}{2}kT$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Root Mean Square Speed:</strong>
+                        <span>$v_{rms} = \sqrt{\frac{3RT}{M}}$</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="formula-block">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-700">3. Optics</h2>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Reflection and Refraction</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Snell's Law:</strong>
+                        <span>$n_1 \sin\theta_1 = n_2 \sin\theta_2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Magnification:</strong>
+                        <span>$m = \frac{h_i}{h_o} = -\frac{v}{u}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Mirror Formula:</strong>
+                        <span>$\frac{1}{f} = \frac{1}{u} + \frac{1}{v}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Lens Formula:</strong>
+                        <span>$\frac{1}{f} = \frac{1}{v} - \frac{1}{u}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Power of a Lens:</strong>
+                        <span>$P = \frac{1}{f}$ (in diopters)</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Diffraction</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Young's Double-Slit Experiment:</strong>
+                        <span>Path difference $\Delta x = d\sin\theta$.</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Constructive Interference:</strong>
+                        <span>$\Delta x = n\lambda$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Destructive Interference:</strong>
+                        <span>$\Delta x = (n + \frac{1}{2})\lambda$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Fringe Width:</strong>
+                        <span>$\beta = \frac{\lambda D}{d}$</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="formula-block">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-700">4. Electricity and Magnetism</h2>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Electrostatics</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Coulomb's Law:</strong>
+                        <span>$F = \frac{k|q_1 q_2|}{r^2}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Electric Field:</strong>
+                        <span>$E = \frac{F}{q_0} = \frac{kq}{r^2}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Electric Potential:</strong>
+                        <span>$V = \frac{W}{q_0} = \frac{kq}{r}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Capacitance:</strong>
+                        <span>$C = \frac{Q}{V}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Energy stored in a capacitor:</strong>
+                        <span>$U = \frac{1}{2}CV^2$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">DC Circuits</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Ohm's Law:</strong>
+                        <span>$V = IR$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Resistors in series:</strong>
+                        <span>$R_{eq} = R_1 + R_2 + ...$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Resistors in parallel:</strong>
+                        <span>$\frac{1}{R_{eq}} = \frac{1}{R_1} + \frac{1}{R_2} + ...$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Joule's Law:</strong>
+                        <span>$H = I^2 Rt$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Kirchhoff's Laws:</strong>
+                        <span>Junction Rule: $\sum I_{in} = \sum I_{out}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Loop Rule:</strong>
+                        <span>$\sum \Delta V = 0$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Magnetic Field</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Lorentz Force:</strong>
+                        <span>$\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Magnetic Force on a current-carrying wire:</strong>
+                        <span>$\mathbf{F} = I(\mathbf{L} \times \mathbf{B})$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Biot-Savart Law:</strong>
+                        <span>$d\mathbf{B} = \frac{\mu_0}{4\pi} \frac{I(d\mathbf{l} \times \mathbf{r})}{r^3}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Ampere's Law:</strong>
+                        <span>$\oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I_{enc}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Faraday's Law of Induction:</strong>
+                        <span>$E = -\frac{d\Phi_B}{dt}$</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="formula-block">
+                <h2 class="text-2xl md:text-3xl font-bold mb-4 text-slate-700">5. Modern Physics</h2>
+
+                <h3 class="text-xl md:text-2xl font-semibold mt-6 mb-3 text-slate-600">Nuclear Physics</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>Mass-Energy Equivalence:</strong>
+                        <span>$E = mc^2$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Radioactive Decay Law:</strong>
+                        <span>$N(t) = N_0 e^{-\lambda t}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Half-life:</strong>
+                        <span>$T_{1/2} = \frac{\ln 2}{\lambda}$</span>
+                    </li>
+                </ul>
+
+                <h3 class="text-xl md::text-2xl font-semibold mt-6 mb-3 text-slate-600">Electrons</h3>
+                <ul>
+                    <li class="formula-item">
+                        <strong>De Broglie Wavelength:</strong>
+                        <span>$\lambda = \frac{h}{p}$</span>
+                    </li>
+                    <li class="formula-item">
+                        <strong>Photoelectric Effect:</strong>
+                        <span>$KE_{max} = hf - \phi$</span>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="text-center text-slate-600 mt-8 mb-4">
+            <p>&copy; 2025 Physics Formulas. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- MathJax for rendering LaTeX equations -->
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>
